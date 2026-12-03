@@ -33,6 +33,9 @@ nav { font-size: 14px; color: var(--muted); border-bottom: 1px solid var(--rule)
 <p>2. TapTap 登录（Login）：经你授权后获取 TapTap 账号标识（openid / unionid）、昵称、头像，用于登录游戏。</p>
 <p>3. 合规认证（Compliance）：实名认证结果、年龄段、游戏时长，用于实名认证与未成年人防沉迷；你的姓名、身份证号等证件信息由 TapTap 合规认证服务直接处理，我们不获取、不保存。</p>
 <p>4. 云存档（CloudSave）：由易玩（上海）网络科技有限公司提供，将游戏进度文件、保存时间与进度摘要关联到当前 TapTap 账号，用于备份和跨设备恢复；SDK 处理系统版本、设备型号、CPU 信息、网络类型、AndroidID、设备内存信息，用于兼容与故障排查。仅在同意本政策并通过登录认证后同步。</p>
+<p>5. 成就（Achievement）：将已达成的游戏成就编号关联到当前 TapTap 账号，用于在平台展示成就；处理系统版本、设备型号、CPU 信息、网络类型、AndroidID、设备内存信息以确保兼容和排查问题，设备名称用于本地数据加密。仅在同意本政策并通过登录认证后同步。</p>
+<p>6. 更新唤起（Update）：你主动选择前往 TapTap 更新时，查询是否安装 TapTap 并打开游戏商店页；SDK 处理系统版本、设备型号、CPU 信息、网络类型、AndroidID、设备内存信息以确保兼容和排查问题。游戏不自行安装其他应用；未安装 TapTap 时使用浏览器打开商店页。</p>
+<p>更新提醒在同意本政策并通过登录认证后，从开发者的 GitHub Pages 静态页面读取已发布版本信息；请求不附带账号或游戏进度，网站托管方会收到网络访问所需的 IP 地址等连接信息。</p>
 <p>TapSDK 在你同意本政策后才初始化。本游戏在 TapSDK 中关闭开放匿名设备标识符（OAID）的反射读取，并关闭 TapSDK 数据分析（TapTap Event）、自动设备登录事件与内购事件上报。上述 SDK 处理个人信息的具体规则以 TapTap 的 TapSDK 隐私政策为准。</p>
 <h2>三、激励视频广告（TapADN SDK）</h2>
 <p>SDK 名称：TapADN SDK；提供方：上海艾得蒽数字科技有限公司；隐私政策：<a href="https://ssp.dirichlet.cn/docs/agreement/">https://ssp.dirichlet.cn/docs/agreement/</a></p>
@@ -41,7 +44,7 @@ nav { font-size: 14px; color: var(--muted); border-bottom: 1px solid var(--rule)
 <p>使用目的：广告投放及监测归因、反作弊、统计分析、减少崩溃与提供稳定服务。收集方式：SDK 自行采集。</p>
 <p>我们的限制：游戏不会向广告 SDK 传入 TapTap 账号标识；已在配置中限制个性化广告，并关闭位置、电话状态（IMEI）、Wi-Fi 列表与 SSID / BSSID、MAC 地址、传感器、外部存储写入、OAID、Android ID 与应用安装列表等可选信息的读取，也不申请对应的系统权限。</p>
 <h2>四、权限说明</h2>
-<p>本游戏仅申请网络权限（INTERNET、ACCESS_NETWORK_STATE），用于 TapTap 登录、实名认证、云存档同步及你主动请求的广告；不申请定位、通讯录、存储、电话、相机、麦克风、应用安装列表、安装应用等权限。</p>
+<p>本游戏仅申请网络权限（INTERNET、ACCESS_NETWORK_STATE），用于 TapTap 登录、实名认证、云存档与成就同步、更新检查及你主动请求的广告；不申请定位、通讯录、存储、电话、相机、麦克风、全部应用安装列表或安装应用权限。更新唤起仅查询指定的 TapTap 客户端是否已安装。</p>
 <h2>五、信息的共享、保存与保护</h2>
 <p>1. 我们不出售你的个人信息，也不会向上述 SDK 以外的其他第三方共享你的信息，法律法规另有规定的除外。</p>
 <p>2. 我们采取合理的技术与管理措施保护你的信息安全，并仅在实现上述目的所需的最短期限内保留相关信息。</p>
